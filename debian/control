@@ -86,13 +86,12 @@ Package: openprinting-ppds
 Architecture: all
 Multi-Arch: foreign
 Depends:
- ${misc:Depends},
+ ${misc:Depends}, 
+ hpijs-ppds,
 Recommends:
  cups,
  cups-client,
  cups-filters | foomatic-filters,
-Suggests:
- hpijs-ppds,
 Description: OpenPrinting printer support - PostScript PPD files
  This package includes a collection of free PostScript Printer Description
  files for PostScript (and clone) printers from various manufacturers, as
